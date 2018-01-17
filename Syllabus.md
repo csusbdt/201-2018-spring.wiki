@@ -34,9 +34,7 @@ This site may come in handy for you at some point.
 
 ## Course Format
 
-The course is centered around 8 programming problem assignments.  There is an assignment for each lab meeting except the last lab.  Each of the lab sessions starts with a quiz of the material covered in the previous week.  After the quiz, you can use the lab time to prepare for next week's quiz or you can work on the programming problem assignments. The last lab will be used for a comprehensive final exam, which will look like a long quiz covering all course topics.
-
-Attendance in the weekly lab sessions is required.  Before attending the lab session, you should study the corresponding lecture and reading material, which is available on the course website.
+The course includes programming assignments, quizzes, midterm and final exam.
 
 ## Course Goals
 
