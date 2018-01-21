@@ -1,5 +1,6 @@
 ## Announcements 
 
+* I am building this course website from [CSE 201 Fall 2017](https://github.com/csusbdt/201-2017-fall/wiki).
 * Tools I use in lecture: [[Screen]], [[Vi]]
 
 
