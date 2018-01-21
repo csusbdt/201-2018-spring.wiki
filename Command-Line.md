@@ -43,7 +43,7 @@ __Instructions__
 Create a text file in your home directory named _echo.cpp_
 that contains the above source code. 
 You'll need a text editor to do this.
-The editor that I use is [[vi]].
+The editor that I use is [[Vi]].
 There are other built-in editors, such as _emacs_, _nano_ and _pico_.
 
 Compile the program with the following command.
