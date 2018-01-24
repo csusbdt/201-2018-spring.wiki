@@ -13,9 +13,8 @@
 |     5   | May 1, 3    | [[Arrays]]                                           | [[Lab 5]] (60 points)          |
 |     6   | May 8, 10   | [[Searching]]<br>[[Sorting]]                         | [[Lab 6]] (70 points)          |
 |     7   | May 15, 17  | MIDTERM (25%) 12:00 noon<br>[[Vectors]]              |  [[Lab 7]] (50 points)         |
-|         | May 22, 24  | HOLIDAY                                              |                                |
-|     8   | May 29, 31  | [[Classes]]                                          | [[Lab 8]] (50 points)<br>Lab 8 Due by Dec 3          |
-|         | Jun 5, 7    | HOLIDAY                                              |                                |
-|     9   |             | Quiz 2 and review for final                          | Makeup Lab                     |
+|     8   | May 22, 24  |                                                      |                                |
+|     9   | May 29, 31  | [[Classes]]                                          | [[Lab 8]] (50 points)          |
+|    10   | Jun 5, 7    | Quiz 2 and review for final                          |                                |
 |    11   | Jun 12      | FINAL EXAMINATION (40%)                              | JB 140, 12:00 - 1:50           |
 
