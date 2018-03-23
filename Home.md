@@ -1,6 +1,7 @@
 ## Announcements 
 
 * Tools I use in lecture: [[Screen]], [[Vi]]
+* [Programming -- Principles and Practice Using C++](http://www.stroustrup.com/programming.html)
 
 
 | Week    |    Date     |                Reading/Lecture                       |      Lab Activities/ Quizes    | 
