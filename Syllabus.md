@@ -46,7 +46,7 @@ The course includes programming assignments, quizzes, midterm and final exam.
 * Learn how to use the Linux command line interface.
 * Learn how to use flow control constructs.
 * Learn how to use functions.
-* Learn how to use arrays.
+* Learn how to use vectors.
 * Learn how to create user-defined datatypes called classes.
 * Learn how to devise algorithms that solve computing problems.
 
