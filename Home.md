@@ -3,6 +3,11 @@
 * [Course Lecture Notes](https://protovision.github.io/cse201_spring2018/)
 * Tools I use in lab: [[Screen]], [[Vi]]
 
+## Schedule
+
+The following table contains links to material that will be removed from this site.
+Some material will appear in [the course lecture notes](https://protovision.github.io/cse201_spring2018/).
+
 | Week    |    Date     |                Reading/Lecture                       |      Lab Activities/ Quizes    | 
 |:-------:|-------------|------------------------------------------------------|--------------------------------|
 |     1   | Apr 3, 5    | [[Syllabus]]<br>[[Introduction]]<br>[[Command Line]]<br>[[Variables]]<br>[[Input/Output]] | [[Lab 1]] (40 points)          |
