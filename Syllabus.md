@@ -14,7 +14,7 @@ Office hours:     Tuesday and Thursday, 2:00 - 4:00, JB 340
 ## Textbook
 
 The focus of the course is on learning a computer language called C++.
-In addition to the lecture notes posted in this site, you will also need to refer to
+In addition to the lecture notes posted, you will also need to refer to
 other sources of information about C++. 
 
 If you learn well with a classic hardcopy text, then Big C++ by Cay Horstmann is good
