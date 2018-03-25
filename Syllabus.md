@@ -9,14 +9,14 @@ Thursday Lab:       Thursday 5:30 - 7:15, JB 359
 Website:            https://github.com/csusbdt/201-2018-spring/wiki
 Instructor:         "Dr. David Turner" <dturner@csusb.edu>
 Office hours:       Tuesday and Thursday, 2:00 - 4:00, JB 340
-Teaching assistant: Mark Swoope
+Teaching assistant: Mark Swoope<br>[lecture notes](https://protovision.github.io/cse201_spring2018/)
 ~~~
 
 ## Textbook
 
 The focus of the course is on learning a computer language called C++.
-In addition to the lecture notes posted, you will also need to refer to
-other sources of information about C++. 
+In addition to the [lecture notes](https://protovision.github.io/cse201_spring2018/), 
+you will also need to refer to other sources of information about C++. 
 
 If you learn well with a classic hardcopy text, then Big C++ by Cay Horstmann is good
 and may be used in CSE 202, depending on the instructor.
