@@ -15,19 +15,23 @@ Lecture notes:      https://protovision.github.io/cse201_spring2018/
 
 ## Textbook
 
-The focus of the course is on learning a computer language called C++.
-In addition to the [lecture notes](https://protovision.github.io/cse201_spring2018/), 
-you will also need to refer to other sources of information about C++. 
+There is no textbook that you need to purchase for this course.
+For reading, you should read [the course lecture notes](https://protovision.github.io/cse201_spring2018/)
+and access other sources of information about the C++ programming language.
 
 If you learn well with a classic hardcopy text, then Big C++ by Cay Horstmann is good
 and may be used in CSE 202, depending on the instructor.
+Another good text is [Programming -- Principles and Practice Using C++](http://www.stroustrup.com/programming.html)
+by the creator of C++ Bjarne Stroustrup.
 There are many alternatives so if you already own a textbook covering C++ that you are satisfied with,
 then use that.
 
-Whether you have a hardcopy text or not,
-I recommend [http://www.cplusplus.com/](http://www.cplusplus.com/)
-for documentation on the C++ language.
-There are valid alternatives so feel free to search for others.
+For online reading, here are 2 good sites.
+
+* [http://en.cppreference.com/w/](http://en.cppreference.com/w/)
+    * [C++ language](http://en.cppreference.com/w/cpp/language)
+    * [C++ standard libraries](http://en.cppreference.com/w/cpp/header)
+* [http://www.cplusplus.com/](http://www.cplusplus.com/)
 
 Also, [Stackoverflow](https://stackoverflow.com/) is an online resource widely 
 used by computer programmers to get answers to technical questions.
