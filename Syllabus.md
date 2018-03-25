@@ -74,9 +74,8 @@ Assignments, quizzes and final exam have point values, which are shown on the co
 
 |         Component         | Percent |
 |---------------------------|---------|
-| Attendance and Class Work |   10%   |
-| Quizzes                   |    5%   |          
-| Labs                      |   25%   |
+| Labs                      |   20%   |
+| Quizzes                   |   20%   |
 | Midterm                   |   25%   |
 | Final Examination         |   35%   |
 
