@@ -5,7 +5,7 @@
 
 ## Schedule
 
-| Week    |    Date     |                    Reading                           |     Lab Activities/ Quizzes    | 
+| Week    |    Date     |                     Notes                            |     Lab Activities/ Quizzes    | 
 |:-------:|-------------|------------------------------------------------------|--------------------------------|
 |     1   | Apr 3, 5    | [[Syllabus]]<br>[[Introduction]]<br>[[Command Line]]<br>[[Variables]]<br>[[Input/Output]] | [[Lab 1]] (40 points)          |
 |     2   | Apr 10, 12  | [[Data types]]<br>[[Conditions]] | [[Lab 2]] (60 points) |
