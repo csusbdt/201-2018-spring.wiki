@@ -86,7 +86,7 @@ Files within the file system are identified using pathnames.
 These pathnames resemble addresses in that they specify a path through a hierarchy of containers to get to some desired target.  For example, the City of San Bernardino is in San Bernardino County, which is in California, which is in the United States.  We could write this address as a pathname as follows.
 
 ~~~
-/USA/California/San Bernardino County/San Bernardino City
+/USA/California/San_Bernardino_County/San_Bernardino_City
 ~~~
 
 File system pathnames are similar. For example, each user in a system has a home directory.
