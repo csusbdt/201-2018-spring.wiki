@@ -5,10 +5,7 @@
 
 ## Schedule
 
-The following table contains links to material that will be removed from this site.
-Some material will appear in [the course lecture notes](https://protovision.github.io/cse201_spring2018/).
-
-| Week    |    Date     |                Reading/Lecture                       |      Lab Activities/ Quizes    | 
+| Week    |    Date     |                    Reading                           |     Lab Activities/ Quizzes    | 
 |:-------:|-------------|------------------------------------------------------|--------------------------------|
 |     1   | Apr 3, 5    | [[Syllabus]]<br>[[Introduction]]<br>[[Command Line]]<br>[[Variables]]<br>[[Input/Output]] | [[Lab 1]] (40 points)          |
 |     2   | Apr 10, 12  | [[Data types]]<br>[[Conditions]] | [[Lab 2]] (60 points) |
