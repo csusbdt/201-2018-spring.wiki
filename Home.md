@@ -2,7 +2,6 @@
 
 * [[Syllabus]]
 * [Course Lecture Notes](https://protovision.github.io/cse201_spring2018/)
-* Tools I use in lab: [[Screen]], [[Vi]]
 
 ## Schedule
 
