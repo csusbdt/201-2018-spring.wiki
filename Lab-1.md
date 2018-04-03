@@ -2,6 +2,13 @@
 
 When keyboards and monitors were first used in the early days of computers, all interaction with the computer was done by typing in characters and reading text displayed on the screen.  There were no mice and no graphics other than characters were displayed in the screen.  You can still interact with computers in this way; it is done using a program called a console or a terminal window.  It turns out that this old style interface is very useful and frequently used to this day by programmers and system administrators.  This is especially true for Linux systems, which are the predominate operating system for distributed computing resources on the Internet.  For this reason, in this course we will learn how to use the command line interface.
 
+## Reading
+
+* [[Introduction]]
+* [[Command Line]]
+* [[Variables]]
+* [[Input/Output]]
+
 ## Preparation (10 points)
 
 You will do your assignments using a [Cloud9](https://c9.io/) workspace.  Your instructor will use your email to send you an invitation to join the _csusb_ team on Cloud9.  The email will have the word _support_ in the subject line.  When you receive this email, follow the link to create a free [Cloud9](http://c9.io/) account. Then do the following.
