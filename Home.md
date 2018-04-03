@@ -12,7 +12,7 @@
 |     2   | Apr 10, 12  |  | [[Lab 2]] (60 points) |
 |     3   | Apr 17, 19  |                     | [[Lab 3]] (100 points)         |
 |     4   | Apr 24, 26  |        | [[Lab 4]] (70 points)          |
-|     5   | May 1, 3    | [[Arrays]]<br>[[Searching]]<br>[[Sorting]]           | [[Lab 5]] (60 points)          |
+|     5   | May 1, 3    |            | [[Lab 5]] (60 points)          |
 |     6   | May 8, 10   | review (Tue) MIDTERM (Thu)                           |                                |
 |     7   | May 15, 17  | [[Vectors]] (Tue) discuss midterm (Thu)              | [[Lab 6]] (70 points)          |
 |     8   | May 22, 24  | [[Classes]]                                          | [[Lab 7]] (50 points)          |
