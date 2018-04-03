@@ -1,3 +1,7 @@
+## Notes
+
+* [[Vectors]]
+
 ## Exercise 1: Debugging exercise (10 points)
 
 Define a lucky array as one that contains at least one 7.
