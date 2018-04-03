@@ -6,6 +6,8 @@ When keyboards and monitors were first used in the early days of computers, all 
 
 * [[Introduction]]
 * [[Command Line]]
+* [[Vi]]
+* [[Screen]]
 * [[Variables]]
 * [[Input/Output]]
 
