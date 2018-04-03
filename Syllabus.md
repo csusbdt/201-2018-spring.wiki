@@ -9,7 +9,7 @@ Thursday Lab:       Thursday 5:30 - 7:15, JB 359
 Website:            https://github.com/csusbdt/201-2018-spring/wiki
 Instructor:         "Dr. David Turner" <dturner@csusb.edu>
 Office hours:       Tuesday and Thursday, 2:00 - 4:00, JB 340
-Teaching assistant: Mark Swoope
+Teaching assistant: "Mark Swoope" <swoopem@coyote.csusb.edu>
 SI leader:          Garret Gant
 ~~~
 
