@@ -1,3 +1,7 @@
+## Notes
+
+* [[Loops]]
+
 ## Exercise 1: Modulo operator (10 points)
 
 Write a C++ program that prompts the user for an integer. The program reads the integer and displays "even number" if the number is even or "odd number" if the number is odd.
