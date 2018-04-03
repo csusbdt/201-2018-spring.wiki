@@ -6,7 +6,7 @@
 
 ## Schedule
 
-| Week    |    Date     |     Lab Activities/ Quizzes    | 
+| Week    |    Date     |           Activities           | 
 |:-------:|-------------|--------------------------------|
 |     1   | Apr 3, 5    | [[Lab 1]] (40 points)          |
 |     2   | Apr 10, 12  | [[Lab 2]] (60 points)          |
