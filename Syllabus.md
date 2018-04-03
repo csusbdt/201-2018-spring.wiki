@@ -10,6 +10,7 @@ Website:            https://github.com/csusbdt/201-2018-spring/wiki
 Instructor:         "Dr. David Turner" <dturner@csusb.edu>
 Office hours:       Tuesday and Thursday, 2:00 - 4:00, JB 340
 Teaching assistant: Mark Swoope
+SI leader:          Garret Gant
 ~~~
 
 ## Textbook
