@@ -1,3 +1,7 @@
+## Notes
+
+* [[Classes]]
+
 ## Exercise 1: Finding the maximum value (10 points)
 
 Provide an implementation of the maximum function whose declaration is shown below. The only argument of the function is a vector _v_ of int. The function returns the largest int that is in the vector _v_.
