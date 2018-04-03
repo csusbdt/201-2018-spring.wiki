@@ -1,3 +1,9 @@
+## Notes
+
+* [[Functions]]
+* [[Code Styling]]
+* [[Scope]]
+
 ## Exercise 1: Debugging compilation errors (10 points)
 
 The following code does not compile.  Fix it.
