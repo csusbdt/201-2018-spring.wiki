@@ -1,3 +1,9 @@
+## Notes
+
+* [[Arrays]]
+* [[Searching]]
+* [[Sorting]]
+
 ## Exercise 1: Debugging logic errors (10 points)
 
 The function minValue given below is supposed to return the smallest value that appears in an array; however, there is a logic error in the code. Fix it.
