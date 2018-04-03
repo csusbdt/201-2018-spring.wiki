@@ -5,6 +5,11 @@
 * Learn the bool data type.
 * Learn about comparison operators (==, <=, !=, etc.) and boolean operators (and, or, not).
 
+## Notes
+
+* [[Data types]]
+* [[Conditions]]
+
 ## Exercise 1: Working with Folders/Directories (10 points)
 
 Create the following directories using the command line.
