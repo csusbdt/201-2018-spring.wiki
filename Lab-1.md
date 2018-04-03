@@ -4,6 +4,7 @@ When keyboards and monitors were first used in the early days of computers, all 
 
 ## Notes
 
+* [Lecture Notes: Computer science](https://protovision.github.io/cse201_spring2018/notes/compsoft.html)
 * [[Introduction]]
 * [[Command Line]]
 * [[Vi]]
