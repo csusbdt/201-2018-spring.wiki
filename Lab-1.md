@@ -27,7 +27,7 @@ You will do your assignments using a [Cloud9](https://c9.io/) workspace.  Your i
 
 ## Learn the Command Line Interface (20 points)
 
-For this assignment, you should complete the interactive [Codecademy command line tutorial](https://www.codecademy.com/en/courses/learn-the-command-line). You will need to create a free account with Codecademy for this purpose.  The tutorial covers topics that will not appear on quizzes or exams; see the lecture notes and the list of example quiz questions to understand what type of problems you are expected to solve from memory in this course.
+For this assignment, you should complete the interactive [Codecademy command line tutorial](https://www.codecademy.com/learn/learn-the-command-line). You will need to create a free account with Codecademy for this purpose.  The tutorial covers topics that will not appear on quizzes or exams; see the lecture notes and the list of example quiz questions to understand what type of problems you are expected to solve from memory in this course.
 
 __command completion__
 
