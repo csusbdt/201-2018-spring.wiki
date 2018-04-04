@@ -151,10 +151,10 @@ rm      | remove file or directory                     | rm a.out
 mkdir   | make directory                               | mkdir basics
 rmdir   | remove directory                             | rmdir basics
 echo    | display something                            | echo $PATH
-tree    | display a tree view of a folder              | tree .
 cat     | display the contents of a file               | cat ~/.bash_profile
 which   | display the pathname to a command            | which ls
 touch   | change access info                           | touch hello.txt
+clear   | clear the terminal window                    | clear
 
 You also need to know how to use the following special symbols:
 
