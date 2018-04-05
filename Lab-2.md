@@ -6,6 +6,8 @@
 
 ## Notes
 
+* [[Variables]]
+* [[Input/Output]]
 * [[Data types]]
 * [[Conditions]]
 
