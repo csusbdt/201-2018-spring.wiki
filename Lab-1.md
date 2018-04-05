@@ -9,8 +9,6 @@ When keyboards and monitors were first used in the early days of computers, all 
 * [[Command Line]]
 * [[Vi]]
 * [[Screen]]
-* [[Variables]]
-* [[Input/Output]]
 
 ## Preparation (10 points)
 
