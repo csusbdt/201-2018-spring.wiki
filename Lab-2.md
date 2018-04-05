@@ -24,4 +24,4 @@ Provide a solution to the previous exercise using the __and__ operator (&amp;&am
 
 ## Exercise 4: The _else-if_ statement (10 points)
 
-Write a C++ program that prompts the user for a temperature value. The program should print "cool" when the temperature is greater than 40 and less than or equal to 60, should print "warm" when the temperature is greater than 60 and less than or equal to 85 and should print "don't go outside" for all other temperature values.
+Write a C++ program that prompts the user for a temperature value. The program should print "cool" when the temperature is greater than 40 and less than or equal to 60, "warm" when the temperature is greater than 60 and less than or equal to 85 and "don't go outside" for all other temperature values.
