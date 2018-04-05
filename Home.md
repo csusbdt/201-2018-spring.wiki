@@ -5,7 +5,7 @@
 
 ## Schedule
 
-| Week    |    Date     |           Activities            | 
+| Week    |    Dates    |           Activities            | 
 |:-------:|-------------|---------------------------------|
 |     1   | Apr 3, 5    | [[Lab 1]]                       |
 |     2   | Apr 10, 12  | Apr 10: [[Quiz 1]]<br>[[Lab 2]] |
