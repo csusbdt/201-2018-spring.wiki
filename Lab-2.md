@@ -1,6 +1,5 @@
 ## Learning Objectives of this Assignment
 
-* Continue learning how to work from the Linux command line.
 * Learn how to write programs to solve simple problems.
 * Learn the bool data type.
 * Learn about comparison operators (==, <=, !=, etc.) and boolean operators (and, or, not).
