@@ -3,7 +3,7 @@ Course:             CSE 201 Introduction to Computer Science I
 School:             CSUSB
 Quarter:            Spring 2018
 Prerequisites:      Some exposure to programming
-Lecture:            Tuesday/Thursday 4:00 - 5:15, JB 140
+Lecture:            Tuesday/Thursday 4:00 - 5:15, TC 15
 Tuesday Lab:        Tuesday 5:30 - 7:15, JB 359
 Thursday Lab:       Thursday 5:30 - 7:15, JB 359
 Website:            https://github.com/csusbdt/201-2018-spring/wiki
