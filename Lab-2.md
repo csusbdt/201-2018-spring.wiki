@@ -14,7 +14,7 @@
 ## Submission
 
 To submit your work on this lab, send to dturner@csusb.edu a link to your Cloud 9 workspace.
-__Include your name in the email__ and use the following subject heading.
+___Include your name in the email___ and use the following subject heading.
 
 ~~~
 201 Lab 2
