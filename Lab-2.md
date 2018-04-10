@@ -11,6 +11,15 @@
 * [[Data types]]
 * [[Conditions]]
 
+## Submission
+
+To submit your work on this lab, send to dturner@csusb.edu a link to your Cloud 9 workspace.
+Include your name in the email and use the following subject heading.
+
+~~~
+201 Lab 2
+~~~
+
 ## Exercise 1: The _if_ statement (10 points)
 
 Write a C++ program that prompts the user to enter a temperature.
