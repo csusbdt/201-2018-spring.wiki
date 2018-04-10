@@ -2,13 +2,7 @@
 
 * [[Loops]]
 
-## Exercise 1: Modulo operator (10 points)
-
-Write a C++ program that prompts the user for an integer. The program reads the integer and displays "even number" if the number is even or "odd number" if the number is odd.
-
-Hint: use the modulo operator (%)
-
-## Exercise 2: Complex boolean expressions (10 points)
+## Exercise 1: Complex boolean expressions (10 points)
 
 Write a program that prompts the user to enter an integer.
 The program then prints "good number" if the number
@@ -16,7 +10,7 @@ is even and greater than 100 or is odd and less than 50.
 Otherwise it prints "bad number".
 Solve the problem with a single _if-else_ statement.
 
-## Exercise 3: Random integers (10 points)
+## Exercise 2: Random integers (10 points)
 
 Write a program that prints a random integer.
 
@@ -52,23 +46,23 @@ To use the _time_ function in your program, you need to include the ctime header
 
 You'll need to call srand with the time function in order to get a different random number each time you run the program.
 
-## Exercise 4: 'While' Loops (10 points)
+## Exercise 3: 'While' Loops (10 points)
 
 Write a C++ program that prints every integer between 330 and 550, inclusive.  Use a _while_ loop.
 
-## Exercise 5: 'Do While' Loops (10 points)
+## Exercise 4: 'Do While' Loops (10 points)
 
 Provide a solution to the previous exercise that uses a _do-while_ loop.
 
-## Exercise 6: 'For' Loops (10 points)
+## Exercise 5: 'For' Loops (10 points)
 
 Provide a solution to the previous exercise that uses a _for_ loop.
 
-## Exercise 7: Guess-the-Number Game (10 points)
+## Exercise 6: Guess-the-Number Game (10 points)
 
 Write a program that implements Guess-the-Number game. The program should enter a loop that starts by printing "What year did Pakistan achieve independence?" After printing this, it reads the user response. (Use cin >> n to read the user response.) If the user enters a value less than 1947, the program prints "too early" and continues the loop. If the user enters a number larger than 1947, the program prints "too late" and continues the loop. If the user enters the number 1947, the program prints "you got it" and then terminates. 
 
-## Exercise 8: Random integers (10 points)
+## Exercise 7: Random integers (10 points)
 
 Write a program that generates a list of 100 random integers in [0, 100), which means between 0 and 99 inclusive.
 
@@ -80,7 +74,7 @@ Save the program output by redirecting the standard output stream to a file. To 
 
 Open numbers.txt in a text editor to see the result.
 
-## Exercise 9: Detecting prime numbers (10 points)
+## Exercise 8: Detecting prime numbers (10 points)
 
 Write a console program that asks the user to enter an integer greater than 1. The program determines if the number entered is prime and writes a message to standard output stream stating whether the number is prime or not. For example, if the user enters 42, the program displays "42 is not prime." If the user enters 47, the program displays "47 is prime."
 
@@ -97,7 +91,7 @@ and so on
 */
 ~~~~
 
-## Exercise 10: Analyzing prefix and postfix notation (10 points)
+## Exercise 9: Analyzing prefix and postfix notation (10 points)
 
 Determine what the following code prints.
 Start by reading and analyzing the code and writing down what you think the code will print.
