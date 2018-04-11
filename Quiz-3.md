@@ -2,7 +2,7 @@ Quiz2 covers the command line material covered in weeks 1 to 3.
 
 _Example question:_
 
-What does the following code print when it runs. (17 points)
+What does the following code print when it runs.
 
 ~~~
 int i = 0;
