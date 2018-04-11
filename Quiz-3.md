@@ -1,3 +1,4 @@
+Quiz2 covers the command line material covered in weeks 1 to 3.
 
 _Example question:_
 
