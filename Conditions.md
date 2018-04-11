@@ -40,10 +40,10 @@ cin >> temperature;
 
 if (temperature <= 32) {
     cout << "It's freezing." << endl;
-} else if (temperature <= 60) {
-    cout << "It's cool." << endl;
+} else if (temperature <= 72) {
+    cout << "It's cold." << endl;
 } else {
-    cout << "It's warm." << endl;
+    cout << "It's hot." << endl;
 }
 ~~~
 
