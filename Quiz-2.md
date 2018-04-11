@@ -1,6 +1,6 @@
 Quiz2 covers the material in weeks 1 to 2.
 
-_Example problems:_
+___Example problems:___
 
 (1) What is the name of the command for invoking the GNU C++ compiler?
 
