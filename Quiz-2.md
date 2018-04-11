@@ -20,19 +20,22 @@ if (t < 60) {
 ~~~
 
 
-_Example question:_
-
-What does the following code print when it runs. (17 points)
-
-~~~
-int i = 0;
-int j = 2;
-int k = ++i + 2 + j++;
-cout << k - 1;
-~~~
-
-_Answer:_
-
-~~~
-4
-~~~
+What is the name of the command for invoking the GNU C++ compiler?
+What is the file extension for a C++ source file?
+Identify the operator(s) and operand(s) in the expression statement: cout << "Hi\n";
+What does cout stand for?
+What is the name of the function that every C++ program must have?
+Identify at least 4 types that one can specify when declaring a variable.
+What is the type of the following literal: 2
+What is the type of the following literal: 2.0
+What is the type of the following literal: '2'
+Express the possible literals that are of type bool.
+Name two of the possible scopes for a variable. 
+What does the following C++ source code print?
+int a = 3;
+int b = 2;
+int c = 0;
+c = a;
+a = b;
+b = c;
+cout << b << endl << a << endl << c << endl;
