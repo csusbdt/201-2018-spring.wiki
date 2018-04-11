@@ -12,9 +12,9 @@ ___Example problems:___
 cout << "Hi\n";
 ~~~
 
-__operators:__
+_operators:_
 
-__operands:__
+_operands:_
 
 
 (4) What does `cout` stand for?
