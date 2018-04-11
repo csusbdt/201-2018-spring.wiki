@@ -62,3 +62,52 @@ if (t < 60) {
 }
 ~~~
 
+
+
+
+
+___Answers:___
+
+(1) g++ (or c++)
+
+(2) .cpp
+
+(3) _operators:_ <<  _operands:_ cout  and  "Hi\n"
+
+(4) standard output stream
+
+(5) main
+
+(6) int, float, char, bool
+
+(7) int
+
+(8) float
+
+(9) char
+
+(10) true and false
+
+(11) local and global
+
+(12) 
+~~~
+0
+0
+0
+~~~
+
+(13) 
+~~~
+int t;
+cout << "Enter temperature: ";
+cin >> t;
+if (t < 60) {
+    cout << "cold";
+} else if (t > 85) {
+    cout << hot";
+} else {
+    cout << "nice";
+}
+~~~
+
