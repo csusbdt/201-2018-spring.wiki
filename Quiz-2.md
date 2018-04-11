@@ -16,7 +16,6 @@ _operators:_
 
 _operands:_
 
-
 (4) What does `cout` stand for?
 
 (5) What is the name of the function that every C++ program must have?
@@ -46,25 +45,6 @@ cout << b << endl << a << endl << c << endl;
 ~~~
 
 (13) Write code that prompts the user for an integer representing the temperature.  If the user enters a number less than 60, print "cold".  If the user enters a number greater than 85, print "hot".  For all other numbers, print "nice".
-
-_Answer:_
-
-~~~
-int t;
-cout << "Enter temperature: ";
-cin >> t;
-if (t < 60) {
-    cout << "cold";
-} else if (t > 85) {
-    cout << hot";
-} else {
-    cout << "nice";
-}
-~~~
-
-
-
-
 
 ___Answers:___
 
