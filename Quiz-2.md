@@ -2,7 +2,7 @@ Quiz2 covers the command line material covered in weeks 1 to 2.
 
 _Example programming problem:_
 
-Write code that prompts the user for an integer representing the temperature.  If the user enters a number less than 60, print "cold".  If the user enters a number greater than 85, print "hot".  For all other numbers, print "nice".
+(1) Write code that prompts the user for an integer representing the temperature.  If the user enters a number less than 60, print "cold".  If the user enters a number greater than 85, print "hot".  For all other numbers, print "nice".
 
 _Answer:_
 
@@ -19,11 +19,11 @@ if (t < 60) {
 }
 ~~~
 
-_Example questions:_
+_Other example questions:_
 
-What is the name of the command for invoking the GNU C++ compiler?
+(2) What is the name of the command for invoking the GNU C++ compiler?
 
-What is the file extension for a C++ source file?
+(3) What is the file extension for a C++ source file?
 
 Identify the operator(s) and operand(s) in the expression statement.
 
