@@ -11,7 +11,7 @@
 |     1   | Apr 3, 5    | [[Lab 1]]                       |
 |     2   | Apr 10, 12  | [[Quiz 1]](Apr 10)<br>[[Lab 2]] |
 |     3   | Apr 17, 19  | [[Quiz 2]](Apr 17)<br>[[Lab 3]] |
-|     4   | Apr 24, 26  | [[Lab 4]]                       |
+|     4   | Apr 24, 26  | [[Quiz 3]](Apr 24)<br>[[Lab 4]] |
 |     5   | May 1, 3    | [[Lab 5]]                       |
 |     6   | May 8, 10   |                                 |
 |     7   | May 15, 17  | [[Lab 6]]                       |
