@@ -54,7 +54,7 @@ ___Answers:___
 
 (3) _operators:_ <<  _operands:_ cout  and  "Hi\n"
 
-(4) standard output stream
+(4) character output 
 
 (5) main
 
@@ -62,13 +62,13 @@ ___Answers:___
 
 (7) int
 
-(8) float
+(8) double
 
 (9) char
 
 (10) true and false
 
-(11) local and global
+(11) block scope and global scope
 
 (12) 
 ~~~
