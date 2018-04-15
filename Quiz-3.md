@@ -31,7 +31,7 @@ _Answer:_
 cout << "Enter a number: ";
 int n;
 cin >> n;
-if (n % 2 == 0 && n < 50) {
+if (n % 2 == 0 && n > 100 || n % 2 == 1 && n < 50) {
     cout << "good number";
 } else {
     cout << "bad number";
