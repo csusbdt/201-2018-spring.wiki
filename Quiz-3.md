@@ -31,6 +31,9 @@ _Answer:_
 cout << "Enter a number: ";
 int n;
 cin >> n;
-if (n % 2 == 0 && n < 50) cout << "good number";
-else cout << "bad number";
+if (n % 2 == 0 && n < 50) {
+    cout << "good number";
+} else {
+    cout << "bad number";
+}
 ~~~
