@@ -48,7 +48,7 @@ You'll need to call srand with the time function in order to get a different ran
 
 ## Exercise 3: 'While' Loops (10 points)
 
-Write a C++ program that prints every integer between 330 and 550, inclusive.  Use a _while_ loop.
+Write a C++ program that prints every integer between 700 and 900, inclusive.  Use a _while_ loop.
 
 ## Exercise 4: 'Do While' Loops (10 points)
 
@@ -60,7 +60,7 @@ Provide a solution to the previous exercise that uses a _for_ loop.
 
 ## Exercise 6: Guess-the-Number Game (10 points)
 
-Write a program that implements Guess-the-Number game. The program should enter a loop that starts by printing "What year did Pakistan achieve independence?" After printing this, it reads the user response. (Use cin >> n to read the user response.) If the user enters a value less than 1947, the program prints "too early" and continues the loop. If the user enters a number larger than 1947, the program prints "too late" and continues the loop. If the user enters the number 1947, the program prints "you got it" and then terminates. 
+Write a program that implements Guess-the-Number game. When the program starts, it generates a random number between 0 and 1000; call this number `n`.  After generating a random number, the program should enter a loop that starts by printing "Guess the number: " After printing this, it reads the user response. If the user enters a value less than `n`, the program prints "too small" and continues the loop. If the user enters a number larger than `n`, the program prints "too big" and continues the loop. If the user enters the number `n`, the program prints "you got it" and then terminates. 
 
 ## Exercise 7: Random integers (10 points)
 
