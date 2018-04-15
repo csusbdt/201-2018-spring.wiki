@@ -64,7 +64,7 @@ Write a program that implements Guess-the-Number game. When the program starts, 
 
 ## Exercise 7: Random integers (10 points)
 
-Write a program that generates a list of 100 random integers in [0, 100), which means between 0 and 99 inclusive.
+Write a program that generates a list of 100 random integers in [0, 100), which means the number are greater than or equal to 0 and strictly less than 100.
 
 Save the program output by redirecting the standard output stream to a file. To do this, run the program as follows.
 
