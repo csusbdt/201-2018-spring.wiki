@@ -14,7 +14,7 @@ Solve the problem with a single _if-else_ statement.
 
 Write a program that prints a random integer.
 
-The C++ standard library contains a pseudo random number generator that you can use to solve this problem. The function _rand_ returns a pseudo random number. To use _rand_ in your programs, you need to include the cstdlib header as follows.
+The C++ standard library contains a pseudo random number generator that you can use to solve this problem. The function _rand_ returns a pseudo random integer between 0 and RAND_MAX. To use _rand_ in your programs, you need to include the cstdlib header as follows.
 
 ~~~
 #include <cstdlib>
