@@ -37,3 +37,13 @@ if (n < 100 || n % 5 == 0 && n < 5000) {
     cout << "bad number";
 }
 ~~~
+
+_Example question:_
+
+Write code that prints a random number between 75 and 125, inclusive.
+
+_Answer:_
+
+~~~
+cout << 75 + rand() % 51;
+~~~
