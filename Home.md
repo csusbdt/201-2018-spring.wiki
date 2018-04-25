@@ -2,7 +2,7 @@
 
 * [[Syllabus]]
 * [Course Lecture Notes](https://protovision.github.io/cse201_spring2018/)
-* [Grade Sheet](https://docs.google.com/spreadsheets/d/e/2PACX-1vQFSNYdCx1l4qgE5FB2yQ2Er93tEy8XBhRsBF_5eZL3FnK-dhWWtKd97jeEcFVaDW4Q6whk_Oz_EYH7/pubhtml?gid=379310698&single=true) I will email your code after you submit Lab 2.
+* [Grade Sheet](https://docs.google.com/spreadsheets/d/e/2PACX-1vQFSNYdCx1l4qgE5FB2yQ2Er93tEy8XBhRsBF_5eZL3FnK-dhWWtKd97jeEcFVaDW4Q6whk_Oz_EYH7/pubhtml?gid=379310698&single=true)
 
 ## Schedule
 
