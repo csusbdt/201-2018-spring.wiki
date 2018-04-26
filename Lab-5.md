@@ -4,7 +4,7 @@
 * [[Searching]]
 * [[Sorting]]
 
-## Exercise 1: Debugging logic errors (10 points)
+## Exercise 1: Debugging logic errors
 
 The function minValue given below is supposed to return the smallest value that appears in a vector; however, there is a logic error in the code. Fix it.
 
@@ -22,7 +22,7 @@ Hint: the function fails for some vectors; try to come up with an array that cau
 (returns a value that is not the minimum).
 
 
-## Exercise 2: Max value in a vector (10 points)
+## Exercise 2: Max value in a vector
 
 Provide an implementation of the _maximum_ function whose declaration is shown below. The function returns the largest int that is in the vector passed into the function.
 ~~~
@@ -30,7 +30,7 @@ int maximum(const vector<int> & v)
 ~~~
 
 
-## Exercise 3: Counting occurrences (10 points)
+## Exercise 3: Counting occurrences
 
 Implement the function _countOccurrences_ whose declaration appears below. The first argument of the function is a vector v of integers, the second argument is an integer _k_. The function returns the number of times _k_ occurs in _v_.
 
@@ -39,14 +39,14 @@ int countOccurrences(const vector<int> & v, int k)
 ~~~
 
 
-## Exercise 4: Lucky vectors (10 points)
+## Exercise 4: Lucky vectors
 
 Implement a function that determines if a vector of int is lucky. The function returns true if the vector passed into it contains at least one 7 and no 13's; otherwise it returns false. A declaration of the function is shown below.
 ~~~
 bool isLucky(const vector<int> & v)
 ~~~
 
-## Exercise 5: Strictly increasing vectors (10 points)
+## Exercise 5: Strictly increasing vectors
 
 Write a function called _isStrictlyIncreasing_ that checks whether a vector of integers contains values that are in strictly increasing order. A declaration of the function is shown below. The function returns true if the elements are in strictly increasing order; otherwise it returns false. For example, it will return true for (-2, 4, 5, 6, 8) and it will return false for (3, 4, 6, 6, 9).
 
