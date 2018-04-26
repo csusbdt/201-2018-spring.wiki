@@ -32,45 +32,31 @@ int maximum(const vector<int> & v)
 
 ## Exercise 3: Counting occurrences (10 points)
 
-Implement the function _countOccurrences_ whose declaration appears below. The first argument of the function is a vector integers, the second argument is an integer _k_. The function returns the number of times _k_ occurs in _v_.
+Implement the function _countOccurrences_ whose declaration appears below. The first argument of the function is a vector v of integers, the second argument is an integer _k_. The function returns the number of times _k_ occurs in _v_.
 
 ~~~
-int countOccurrences(int a[], int len, int k)
+int countOccurrences(const vector<int> & v, int k)
 ~~~
 
 
-## Exercise 4: Lucky arrays (10 points)
+## Exercise 4: Lucky vectors (10 points)
 
-Implement a function that determines if an array of int is lucky. The function returns true if the array passed into it contains at least one 7 and no 13's; otherwise it returns false. A declaration of the function is shown below.
+Implement a function that determines if a vector of int is lucky. The function returns true if the vector passed into it contains at least one 7 and no 13's; otherwise it returns false. A declaration of the function is shown below.
 ~~~
-bool isLucky(int a[], int len)
-~~~
-
-## Exercise 5: Two dimensional arrays (10 points)
-
-Implement a function that counts the number of negative integers in a two-dimensional array with 100 rows and 100 columns. The function takes a two-dimensional array of int and returns the number of negative numbers in it. A declaration of the function is shown below.
-
-~~~
-int countNegatives(int a[100][100]);
+bool isLucky(const vector<int> & v)
 ~~~
 
-## Exercise 6: Strictly increasing arrays (10 points)
+## Exercise 5: Strictly increasing vectors (10 points)
 
-Write a function called _isStrictlyIncreasing_ that checks whether an array of integers contains values that are in strictly increasing order. A declaration of the function is shown below. The function returns true if the elements are in strictly increasing order; otherwise it returns false. For example, it will return true for (-2, 4, 5, 6, 8) and it will return false for (3, 4, 6, 6, 9).
+Write a function called _isStrictlyIncreasing_ that checks whether a vector of integers contains values that are in strictly increasing order. A declaration of the function is shown below. The function returns true if the elements are in strictly increasing order; otherwise it returns false. For example, it will return true for (-2, 4, 5, 6, 8) and it will return false for (3, 4, 6, 6, 9).
 
 ~~~
-bool isStrictlyIncreasing(int a[], int len)
+bool isStrictlyIncreasing(const vector<int> & v)
 ~~~
 
-<!--
-##  Exercise 7: The _echo_ command
-
-Implement a version of the _echo_ command.
-
-See [Command Line, section Command line arguments](Command-Line#command-line-arguments) for a description of the _echo_ command and the beginning of a solution.
 
 
-##  Exercise 8: The _which_ command
+##  Exercise 6: The _which_ command
 
 Implement a version of the _which_ command.
 
@@ -86,7 +72,7 @@ You can accomplish this task using the following procedure.
    If there is a match, print out the pathname to the folder followed by the filename.
 
 You also can use the following program as a starting point for solving this problem.
-This starter code demonstrates how to run the _ls_ command and capture its output.
+This starter code demonstrates how to run the _echo_ command and capture its output.
 
 ~~~
 #include <iostream>
@@ -97,7 +83,7 @@ This starter code demonstrates how to run the _ls_ command and capture its outpu
 using namespace std;
 
 int main(int argc, char * argv[]) {
-        const char * cmd = "ls";
+        const char * cmd = "echo $PATH";
 
         FILE * pipe = popen(cmd, "r");
         if (pipe == 0) {
@@ -112,4 +98,4 @@ int main(int argc, char * argv[]) {
         fclose(pipe);
 }
 ~~~
--->
+
