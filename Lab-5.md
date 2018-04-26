@@ -6,10 +6,10 @@
 
 ## Exercise 1: Debugging logic errors (10 points)
 
-The function minValue given below is supposed to return the smallest value that appears in an array; however, there is a logic error in the code. Fix it.
+The function minValue given below is supposed to return the smallest value that appears in a vector; however, there is a logic error in the code. Fix it.
 
 ~~~
-int minValue(int a[], int len) {
+int minValue(const vector<int> & v) {
     int smallest = 0;
     for (int i = 0; i < len; ++i) {
         if (a[i] < smallest) smallest = a[i];
@@ -18,21 +18,21 @@ int minValue(int a[], int len) {
 }
 ~~~
 
-Hint: the function fails for some arrays; try to come up with an array that causes the function to fail
+Hint: the function fails for some vectors; try to come up with an array that causes the function to fail
 (returns a value that is not the minimum).
 
 
-## Exercise 2: Max value in an array (10 points)
+## Exercise 2: Max value in a vector (10 points)
 
-Provide an implementation of the _maximum_ function whose declaration is shown below. The first argument of the function is an array of int and the second argument is the number of ints that are in the array. The function returns the largest int that is in the array.
+Provide an implementation of the _maximum_ function whose declaration is shown below. The function returns the largest int that is in the vector passed into the function.
 ~~~
-int maximum(int a[], int numberOfElements)
+int maximum(const vector<int> & v)
 ~~~
 
 
 ## Exercise 3: Counting occurrences (10 points)
 
-Implement the function _countOccurrences_ whose declaration appears below. The first argument of the function is an array _a_ of integers, the second argument _len_ is the number of elements in the array, and the third argument is an integer _k_. The function returns the number of times _k_ occurs in _a_.
+Implement the function _countOccurrences_ whose declaration appears below. The first argument of the function is a vector integers, the second argument is an integer _k_. The function returns the number of times _k_ occurs in _v_.
 
 ~~~
 int countOccurrences(int a[], int len, int k)
