@@ -99,3 +99,4 @@ int main(int argc, char * argv[]) {
 }
 ~~~
 
+Hint: when I solved this problem, I used the [__find_last_of__ function of the string class](http://www.cplusplus.com/reference/string/string/find_last_of/).
