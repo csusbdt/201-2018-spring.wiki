@@ -54,11 +54,11 @@ Write a function called _isStrictlyIncreasing_ that checks whether a vector of i
 bool isStrictlyIncreasing(const vector<int> & v)
 ~~~
 
+##  Extra Credit: The _which_ command
 
-
-##  Exercise 6: The _which_ command
-
-Implement a version of the _which_ command.
+Implement a version of the _which_ command.  This will be a time consuming project if you do it right.
+By doing it right I mean solve the problem without searching the internet for code that implements the __which__ command.
+No extra credit is available for locating someone else's code.
 
 The _which_ command displays the pathname of an executable.
 See [[Command Line]] for additional context.
@@ -99,4 +99,4 @@ int main(int argc, char * argv[]) {
 }
 ~~~
 
-Hint: when I solved this problem, I used the [__find_last_of__ function of the string class](http://www.cplusplus.com/reference/string/string/find_last_of/).
+Hint: You can run the echo command with `$PATH` shown above to get a list of directories where Bash searches to find the executable files for commands entered on the command line.  Use a similar process to list the contents of each of these directories.  Check to see if the command in `arg[1]` appears in any of these lists.  The [__find_last_of__ function of the string class](http://www.cplusplus.com/reference/string/string/find_last_of/) might be useful.
