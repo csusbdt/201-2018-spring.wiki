@@ -27,7 +27,7 @@ Implement a function that uses binary search to find a given value _k_ in a vect
 
 Write test code that thoroughly tests your function.
 
-## Exercise 4: Sorting (10 points)
+## Exercise 4: Sorting
 
 ~~~
 void mysort(const vector<int> & v)
@@ -41,7 +41,7 @@ Implement a simple sorting algorithm rather than an efficient algorithm.
 
 Write code that thoroughly tests your function.
 
-## Exercise 5: Comparison (10 points)
+## Exercise 5: Comparison
 
 For this exercise, create 2 programs defined in files _slow.cpp_ and _fast.cpp_.
 
