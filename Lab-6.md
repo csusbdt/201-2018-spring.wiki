@@ -20,20 +20,20 @@ Implement a function that searches for a given value k in a vector of integers. 
 ## Exercise 3: Binary search (10 points)
 
 ~~~
-int binarySearch(int a[], int size, int k);
+int binarySearch(const vector<int> & v, int k);
 ~~~
 
-Implement a function that uses binary search to find a given value _k_ in an array of integers _a_ whose elements are in increasing order. If the value is found, the function returns the index of the value in the array; otherwise it returns -1. For example, for _a_ = (-2, 4, 5, 6, 8) and _k_ = 1, the function returns -1. For _k_ = 5 it returns 2. A declaration of the function is given above. Write your own implementation of binary search; do not use the search function available in the C++ standard library.
+Implement a function that uses binary search to find a given value _k_ in a vector of integers _v_ whose elements are in increasing order. If the value is found, the function returns the index of the value in the array; otherwise it returns -1. For example, for _v_ = (-2, 4, 5, 6, 8) and _k_ = 1, the function returns -1. For _k_ = 5 it returns 2. A declaration of the function is given above. Write your own implementation of binary search; do not use the search function available in the C++ standard library.
 
 Write test code that thoroughly tests your function.
 
 ## Exercise 4: Sorting (10 points)
 
 ~~~
-void mysort(int a[], int len);
+void mysort(const vector<int> & v)
 ~~~
 
-Write a function called mysort that rearranges elements of an array _a_ so that they form an increasing sequence of values. Allow for different array positions to contain the same value.
+Write a function called mysort that rearranges elements of a vector _v_ so that they form an increasing sequence of values. Allow for different array positions to contain the same value.
 
 Develop your own sorting algorithm; do not use a predefined sort routine from the standard library.
 
@@ -50,7 +50,7 @@ In slow.cpp, generate a random array of size 200,000 and pass it to your sorting
 In fast.cpp, generate a random array of size 200,000 and pass it to the sort routine that is part of the C++ standard library. The following code shows how you would call the sort function on an array _a_ of size 200,000.
 
 ~~~
-sort(a, a + 200000);
+sort(v.begin(), v.end());
 ~~~
 
 If the above line fails to compile, you may need to include the algorithm header as follows.
