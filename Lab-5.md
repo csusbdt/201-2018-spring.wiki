@@ -1,6 +1,6 @@
 ## Notes
 
-* [[Arrays]]
+* [[Arrays]] and [[Vectors]]
 * [[Searching]]
 * [[Sorting]]
 
