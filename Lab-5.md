@@ -11,7 +11,7 @@ The function minValue given below is supposed to return the smallest value that 
 ~~~
 int minValue(const vector<int> & v) {
     int smallest = 0;
-    for (int i = 0; i < len; ++i) {
+    for (int i = 0; i < v.size(); ++i) {
         if (a[i] < smallest) smallest = a[i];
     }
     return smallest;
