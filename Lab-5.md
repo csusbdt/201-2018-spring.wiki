@@ -41,7 +41,9 @@ int countOccurrences(const vector<int> & v, int k)
 
 ## Exercise 4: Lucky vectors
 
-Implement a function that determines if a vector of int is lucky. The function returns true if the vector passed into it contains at least one 7 and no 13's; otherwise it returns false. A declaration of the function is shown below.
+For this problem, consider a vector lucky if it contains at least one 7 and no 13's.
+Implement a function that determines if a vector of int is lucky. 
+A declaration of the function is shown below.
 ~~~
 bool isLucky(const vector<int> & v)
 ~~~
