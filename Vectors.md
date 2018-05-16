@@ -42,6 +42,6 @@ There are many other functions in the vector class but _size_, _push_back_ and _
 
 ## Optional Lectures
 
-* [Vector lecture, May 4, 2016](https://www.youtube.com/watch?v=AZIiVRA-TzM&t=42m40s)
+* [Vector lecture, May 4, 2016](https://www.youtube.com/watch?v=AZIiVRA-TzM&t=42m40s) (Covers linear and binary search.)
 * [Vector lecture, August 8, 2016](https://youtu.be/y9gw8MYqqr8)
 * [Vector/Classes lecture, August 17, 2016](https://youtu.be/6H7LdlP8W7s)
