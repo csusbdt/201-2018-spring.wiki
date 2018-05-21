@@ -15,7 +15,7 @@ bool areIdentical(const vector<int> & u, const vector<int> & v)
 int search(const vector<int> & v, int k);
 ~~~
 
-Implement a function that searches for a given value k in a vector of integers. Do not assume the values are in order. If the value is found, the function returns the index of the value in the vector; otherwise it returns -1. For example, for v = (-2, 4, 18, 6, -10) and k = 1, the function returns -1. and for k = 4 it returns 1. A declaration of the function is given above. Include test code.
+Implement a function that searches for a given value k in a vector of integers. Do not assume the values are in order. If the value is found, the function returns the index of the first occurrence of the value in the vector; otherwise it returns -1. For example, for v = (-2, 4, 18, 6, -10) and k = 1, the function returns -1. and for k = 4 it returns 1. A declaration of the function is given above. Include test code.
 
 ## Exercise 3: Binary search (10 points)
 
