@@ -1,3 +1,7 @@
+## Notes
+
+* [[Classes]]
+
 ## Exercise 1: Rectangle class (20 points)
 
 Implement a rectangle class in accordance with the following UML class diagram.
